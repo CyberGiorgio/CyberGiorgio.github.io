@@ -1,0 +1,116 @@
+/**
+ * L'elenco dei giochi, nell'ordine in cui compaiono.
+ * status: 'released' | 'testing' | 'development'. Con 'released' serve anche storeUrl.
+ * layout: 'phones' (schermate affiancate) | 'strip' (mondi a tutta larghezza) | 'scene' (illustrazione a tutto schermo).
+ */
+export const GAMES = [
+  {
+    id: 'gravity-spin',
+    name: 'Gravity Spin',
+    status: 'testing',
+    layout: 'phones',
+    icon: 'gravity-spin.svg',
+    images: ['gravity-spin-1.webp', 'gravity-spin-2.webp'],
+    en: {
+      genre: 'Puzzle',
+      line: 'Clear a group, then the whole board falls a new way.',
+      text: 'Gravity turns a quarter after every move: down, right, up, left. The group you leave behind matters more than the one you clear.',
+      facts: ['100 levels on 10 planets', 'Up to 3 stars per level', 'Free, with ads'],
+      alt: 'Gravity Spin level with coloured pieces on a grid',
+    },
+    it: {
+      genre: 'Rompicapo',
+      line: 'Togli un gruppo e tutto il tabellone cade da un’altra parte.',
+      text: 'Dopo ogni mossa la gravità fa un quarto di giro: giù, destra, su, sinistra. Conta più il gruppo che lasci di quello che togli.',
+      facts: ['100 livelli su 10 pianeti', 'Fino a 3 stelle per livello', 'Gratis, con annunci'],
+      alt: 'Livello di Gravity Spin con pezzi colorati su una griglia',
+    },
+  },
+  {
+    id: 'time-mirror',
+    name: 'Time Mirror',
+    status: 'testing',
+    layout: 'phones',
+    icon: 'time-mirror.svg',
+    images: ['time-mirror-1.webp', 'time-mirror-2.webp'],
+    en: {
+      genre: 'Logic',
+      line: 'The one holding the door open is you, five turns ago.',
+      text: 'A ghost repeats every step you took, a few turns late. Doors stay open only while someone stands on their plate, so walk today where you will need help tomorrow.',
+      facts: ['100 levels on 10 planets', 'Footprints show the ghost’s next steps', 'No timer: think as long as you like', 'Free, with ads'],
+      alt: 'Time Mirror level with a ball, a ghost and locked doors',
+    },
+    it: {
+      genre: 'Logica',
+      line: 'A tenerti aperta la porta sei tu, cinque turni fa.',
+      text: 'Un fantasma ripete ogni tuo passo con qualche turno di ritardo. Le porte restano aperte solo se qualcuno sta sulla loro piastra: cammina adesso dove ti servirà aiuto dopo.',
+      facts: ['100 livelli su 10 pianeti', 'Le orme mostrano i prossimi passi del fantasma', 'Nessun timer: pensaci quanto vuoi', 'Gratis, con annunci'],
+      alt: 'Livello di Time Mirror con una palla, un fantasma e porte chiuse',
+    },
+  },
+  {
+    id: 'rift-runner',
+    name: 'Rift Runner',
+    status: 'development',
+    layout: 'strip',
+    images: ['rift-runner-1.webp', 'rift-runner-2.webp', 'rift-runner-3.webp', 'rift-runner-4.webp'],
+    en: {
+      genre: '3D runner',
+      line: 'Three lanes, three portals, four worlds that play differently.',
+      text: 'Slide under vines in the jungle, dodge drones that switch lanes in orbit. Run on foot, or take the motorbike, the pick-up or the spaceship.',
+      facts: [],
+      captions: ['Neon City', 'Jungle Temple', 'Frozen Peaks', 'Orbit Station'],
+      alt: 'A robot running through',
+    },
+    it: {
+      genre: 'Corsa in 3D',
+      line: 'Tre corsie, tre portali, quattro mondi che si giocano in modo diverso.',
+      text: 'Scivoli sotto le liane nella giungla e schivi droni che cambiano corsia in orbita. Corri a piedi, oppure in moto, in pick-up o in navicella.',
+      facts: [],
+      captions: ['Neon City', 'Jungle Temple', 'Frozen Peaks', 'Orbit Station'],
+      alt: 'Un robot che corre in',
+    },
+  },
+  {
+    id: 'rift-eater',
+    name: 'Rift Eater',
+    status: 'development',
+    layout: 'phones',
+    images: ['rift-eater-1.webp', 'rift-eater-2.webp', 'rift-eater-3.webp'],
+    en: {
+      genre: '3D arcade',
+      line: 'You are the hole in the floor, and you are hungry.',
+      text: 'Start with olives and doughnuts, grow, and end up swallowing the furniture. Whatever you eat becomes ammunition against the robots hunting you.',
+      facts: ['Four worlds: food, sport, fashion, video games', 'Seven kinds of mission', 'Rooms, walls and a boss per world'],
+      alt: 'A portal in the floor swallowing objects in Rift Eater',
+    },
+    it: {
+      genre: 'Arcade in 3D',
+      line: 'Sei il buco nel pavimento, e hai fame.',
+      text: 'Cominci con olive e ciambelle, cresci e finisci per inghiottire l’arredamento. Quello che mangi diventa munizioni contro i robot che ti cercano.',
+      facts: ['Quattro mondi: cibo, sport, moda, videogiochi', 'Sette tipi di missione', 'Stanze, muri e un boss per ogni mondo'],
+      alt: 'Un portale nel pavimento che inghiotte oggetti in Rift Eater',
+    },
+  },
+  {
+    id: 'saltpost',
+    name: 'Saltpost',
+    status: 'development',
+    layout: 'scene',
+    images: ['saltpost.webp'],
+    en: {
+      genre: 'Story adventure',
+      line: 'Some letters never arrived. They learned to swim.',
+      text: 'Seven years ago a mail ferry vanished with 41 people on board. You are Iva, the last courier of the islands, and the lost letters are coming out of the sea to find you. Their ink is still fresh.',
+      facts: ['A prologue with five endings'],
+      alt: 'Iva the courier and her inky companion Blot on a pier at night, under a full moon',
+    },
+    it: {
+      genre: 'Avventura con storia',
+      line: 'Certe lettere non sono mai arrivate. Hanno imparato a nuotare.',
+      text: 'Sette anni fa un traghetto postale è svanito con 41 persone a bordo. Tu sei Iva, l’ultima corriera dell’arcipelago, e le lettere perdute escono dal mare per cercarti. Il loro inchiostro è ancora fresco.',
+      facts: ['Un prologo con cinque finali'],
+      alt: 'La corriera Iva e il suo compagno d’inchiostro Blot su un molo di notte, sotto la luna piena',
+    },
+  },
+]

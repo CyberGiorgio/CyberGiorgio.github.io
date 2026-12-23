@@ -1,4 +1,114 @@
 <!DOCTYPE html>
-<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Giodex</title>
-<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.6}@media (prefers-color-scheme:dark){body{background:#111;color:#ddd}a{color:#8ab4f8}}</style></head>
-<body><h1>Giodex</h1><p>Giochi puzzle per Android: Gravity Spin e Time Mirror.</p><p><a href="privacy.html">Privacy / Privacy policy</a></p></body></html>
+<!-- Generato da tools/build.mjs: modifica content/ e rilancia "npm run build". -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Giodex: mobile games</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Giodex is an independent studio making Android games: logic puzzles, 3D arcade games and a story adventure.">
+<meta name="theme-color" content="#9de4de">
+<link rel="canonical" href="https://cybergiorgio.github.io/">
+<link rel="alternate" hreflang="en" href="https://cybergiorgio.github.io/">
+<link rel="alternate" hreflang="it" href="https://cybergiorgio.github.io/it/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Giodex">
+<meta property="og:title" content="Small games with a twist in the rules">
+<meta property="og:description" content="Giodex is an independent studio making Android games: logic puzzles, 3D arcade games and a story adventure.">
+<meta property="og:url" content="https://cybergiorgio.github.io/">
+<meta property="og:image" content="https://cybergiorgio.github.io/assets/img/share-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script type="module" src="assets/board.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="index.html" aria-label="Giodex">Gi<span class="ball">o</span>dex</a>
+  <nav><a href="#games">The games</a><a href="it/index.html" hreflang="it" lang="it">Italiano</a></nav>
+</header>
+<main id="main">
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>Small games with a twist in the rules</h1>
+      <p class="intro">Giodex is an independent studio making Android games: logic puzzles, 3D arcade and a story adventure.</p>
+      <p class="try">This board is a real Gravity Spin level. Tap two or more touching pieces of the same shape. After every move, gravity turns.</p>
+      <a class="cta" href="#games">See the games</a>
+    </div>
+    <div class="board" data-board="{&quot;layout&quot;:[&quot;1...&quot;,&quot;00..&quot;,&quot;2201&quot;,&quot;1221&quot;],&quot;texts&quot;:{&quot;label&quot;:&quot;Playable Gravity Spin level&quot;,&quot;pieces&quot;:[&quot;circle&quot;,&quot;square&quot;,&quot;diamond&quot;],&quot;piece&quot;:&quot;{shape}, row {row}, column {col}&quot;,&quot;down&quot;:&quot;Gravity pulls down&quot;,&quot;right&quot;:&quot;Gravity pulls right&quot;,&quot;up&quot;:&quot;Gravity pulls up&quot;,&quot;left&quot;:&quot;Gravity pulls left&quot;,&quot;single&quot;:&quot;That one is alone. Find two that touch.&quot;,&quot;won&quot;:&quot;Solved in {moves} moves. The best is {best}.&quot;,&quot;stuck&quot;:&quot;No pairs left. Try another order.&quot;,&quot;restart&quot;:&quot;Start again&quot;}}" data-gravity="down" role="group" aria-label="Playable Gravity Spin level">
+      <div class="plate"><div class="holes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="field"><button type="button" class="piece shape-1 r0 c0" data-id="0" aria-label="square"></button><button type="button" class="piece shape-0 r1 c0" data-id="4" aria-label="circle"></button><button type="button" class="piece shape-0 r1 c1" data-id="5" aria-label="circle"></button><button type="button" class="piece shape-2 r2 c0" data-id="8" aria-label="diamond"></button><button type="button" class="piece shape-2 r2 c1" data-id="9" aria-label="diamond"></button><button type="button" class="piece shape-0 r2 c2" data-id="10" aria-label="circle"></button><button type="button" class="piece shape-1 r2 c3" data-id="11" aria-label="square"></button><button type="button" class="piece shape-1 r3 c0" data-id="12" aria-label="square"></button><button type="button" class="piece shape-2 r3 c1" data-id="13" aria-label="diamond"></button><button type="button" class="piece shape-2 r3 c2" data-id="14" aria-label="diamond"></button><button type="button" class="piece shape-1 r3 c3" data-id="15" aria-label="square"></button></div></div>
+      <div class="board-foot"><p class="board-status" role="status">Gravity pulls down</p><button type="button" class="restart" hidden>Start again</button></div>
+    </div>
+  </section>
+  <section class="index" id="games" aria-labelledby="games-heading">
+    <h2 id="games-heading">The games</h2>
+    <ul><li><a href="#gravity-spin"><b>Gravity Spin</b><span>Puzzle</span><small>In testing on Google Play</small></a></li><li><a href="#time-mirror"><b>Time Mirror</b><span>Logic</span><small>In testing on Google Play</small></a></li><li><a href="#rift-runner"><b>Rift Runner</b><span>3D runner</span><small>In development</small></a></li><li><a href="#rift-eater"><b>Rift Eater</b><span>3D arcade</span><small>In development</small></a></li><li><a href="#saltpost"><b>Saltpost</b><span>Story adventure</span><small>In development</small></a></li></ul>
+  </section>
+
+  <section class="game phones" id="gravity-spin" aria-labelledby="gravity-spin-name">
+    <div class="copy">
+      <div class="name"><img class="icon" src="assets/img/gravity-spin.svg" alt="" width="72" height="72"><div><h3 id="gravity-spin-name">Gravity Spin</h3><p class="genre">Puzzle</p></div></div>
+      <p class="line">Clear a group, then the whole board falls a new way.</p>
+      <p class="text">Gravity turns a quarter after every move: down, right, up, left. The group you leave behind matters more than the one you clear.</p>
+      <ul><li>100 levels on 10 planets</li><li>Up to 3 stars per level</li><li>Free, with ads</li></ul>
+      <p class="status">In testing on Google Play</p>
+    </div>
+    <div class="shots"><img src="assets/img/gravity-spin-1.webp" alt="Gravity Spin level with coloured pieces on a grid" width="640" height="1138" loading="lazy" decoding="async"><img src="assets/img/gravity-spin-2.webp" alt="" width="640" height="1138" loading="lazy" decoding="async"></div>
+  </section>
+
+  <section class="game phones" id="time-mirror" aria-labelledby="time-mirror-name">
+    <div class="copy">
+      <div class="name"><img class="icon" src="assets/img/time-mirror.svg" alt="" width="72" height="72"><div><h3 id="time-mirror-name">Time Mirror</h3><p class="genre">Logic</p></div></div>
+      <p class="line">The one holding the door open is you, five turns ago.</p>
+      <p class="text">A ghost repeats every step you took, a few turns late. Doors stay open only while someone stands on their plate, so walk today where you will need help tomorrow.</p>
+      <ul><li>100 levels on 10 planets</li><li>Footprints show the ghost’s next steps</li><li>No timer: think as long as you like</li><li>Free, with ads</li></ul>
+      <p class="status">In testing on Google Play</p>
+    </div>
+    <div class="shots"><img src="assets/img/time-mirror-1.webp" alt="Time Mirror level with a ball, a ghost and locked doors" width="640" height="1138" loading="lazy" decoding="async"><img src="assets/img/time-mirror-2.webp" alt="" width="640" height="1138" loading="lazy" decoding="async"></div>
+  </section>
+
+  <section class="game strip" id="rift-runner" aria-labelledby="rift-runner-name">
+    <div class="copy">
+      <div class="name"><div><h3 id="rift-runner-name">Rift Runner</h3><p class="genre">3D runner</p></div></div>
+      <p class="line">Three lanes, three portals, four worlds that play differently.</p>
+      <p class="text">Slide under vines in the jungle, dodge drones that switch lanes in orbit. Run on foot, or take the motorbike, the pick-up or the spaceship.</p>
+      
+      <p class="status">In development</p>
+    </div>
+    <div class="worlds"><figure><img src="assets/img/rift-runner-1.webp" alt="A robot running through Neon City" width="640" height="1078" loading="lazy" decoding="async"><figcaption>Neon City</figcaption></figure><figure><img src="assets/img/rift-runner-2.webp" alt="A robot running through Jungle Temple" width="640" height="1078" loading="lazy" decoding="async"><figcaption>Jungle Temple</figcaption></figure><figure><img src="assets/img/rift-runner-3.webp" alt="A robot running through Frozen Peaks" width="640" height="1078" loading="lazy" decoding="async"><figcaption>Frozen Peaks</figcaption></figure><figure><img src="assets/img/rift-runner-4.webp" alt="A robot running through Orbit Station" width="640" height="1078" loading="lazy" decoding="async"><figcaption>Orbit Station</figcaption></figure></div>
+  </section>
+
+  <section class="game phones" id="rift-eater" aria-labelledby="rift-eater-name">
+    <div class="copy">
+      <div class="name"><div><h3 id="rift-eater-name">Rift Eater</h3><p class="genre">3D arcade</p></div></div>
+      <p class="line">You are the hole in the floor, and you are hungry.</p>
+      <p class="text">Start with olives and doughnuts, grow, and end up swallowing the furniture. Whatever you eat becomes ammunition against the robots hunting you.</p>
+      <ul><li>Four worlds: food, sport, fashion, video games</li><li>Seven kinds of mission</li><li>Rooms, walls and a boss per world</li></ul>
+      <p class="status">In development</p>
+    </div>
+    <div class="shots"><img src="assets/img/rift-eater-1.webp" alt="A portal in the floor swallowing objects in Rift Eater" width="640" height="1164" loading="lazy" decoding="async"><img src="assets/img/rift-eater-2.webp" alt="" width="640" height="1164" loading="lazy" decoding="async"><img src="assets/img/rift-eater-3.webp" alt="" width="640" height="1164" loading="lazy" decoding="async"></div>
+  </section>
+
+  <section class="game scene" id="saltpost" aria-labelledby="saltpost-name">
+    <div class="copy">
+      <div class="name"><div><h3 id="saltpost-name">Saltpost</h3><p class="genre">Story adventure</p></div></div>
+      <p class="line">Some letters never arrived. They learned to swim.</p>
+      <p class="text">Seven years ago a mail ferry vanished with 41 people on board. You are Iva, the last courier of the islands, and the lost letters are coming out of the sea to find you. Their ink is still fresh.</p>
+      <ul><li>A prologue with five endings</li></ul>
+      <p class="status">In development</p>
+    </div>
+    <div class="shots"><img src="assets/img/saltpost.webp" alt="Iva the courier and her inky companion Blot on a pier at night, under a full moon" width="2304" height="1440" loading="lazy" decoding="async"></div>
+  </section>
+  <section class="studio">
+    <h2>What our puzzles have in common</h2>
+    <dl><div><dt>Every level can be solved</dt><dd>A program plays each one before you do and counts the fewest moves it takes.</dd></div><div><dt>They work offline</dt><dd>No connection and no account needed. Your progress is saved on your phone.</dd></div><div><dt>Five languages</dt><dd>English, Italian, Spanish, French and German.</dd></div></dl>
+  </section>
+</main>
+<footer>
+  <p class="brand">Gi<span class="ball">o</span>dex</p>
+  <p><a href="privacy.html#en">Privacy policy</a></p>
+  <p>© 2026 Giodex. Google Play is a trademark of Google LLC.</p>
+</footer>
+</body>
+</html>

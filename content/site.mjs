@@ -1,0 +1,85 @@
+/** Nome, indirizzo e testi comuni del sito. Il nome si cambia solo qui. */
+export const SITE = {
+  name: 'Giodex',
+  url: 'https://cybergiorgio.github.io',
+  year: 2026,
+}
+
+/** Il livello 4 del primo pianeta di Gravity Spin, giocabile in cima alla pagina. */
+export const DEMO_LAYOUT = ['1...', '00..', '2201', '1221']
+
+/** @type {Record<string, Record<string, any>>} */
+export const TEXTS = {
+  en: {
+    path: '',
+    title: 'Giodex: mobile games',
+    description: 'Giodex is an independent studio making Android games: logic puzzles, 3D arcade games and a story adventure.',
+    headline: 'Small games with a twist in the rules',
+    intro: 'Giodex is an independent studio making Android games: logic puzzles, 3D arcade and a story adventure.',
+    tryIt: 'This board is a real Gravity Spin level. Tap two or more touching pieces of the same shape. After every move, gravity turns.',
+    toGames: 'See the games',
+    skip: 'Skip to content',
+    gamesHeading: 'The games',
+    otherLanguage: 'Italiano',
+    status: { released: 'Out now', testing: 'In testing on Google Play', development: 'In development' },
+    store: 'Get it on Google Play',
+    studioHeading: 'What our puzzles have in common',
+    studio: [
+      ['Every level can be solved', 'A program plays each one before you do and counts the fewest moves it takes.'],
+      ['They work offline', 'No connection and no account needed. Your progress is saved on your phone.'],
+      ['Five languages', 'English, Italian, Spanish, French and German.'],
+    ],
+    privacy: 'Privacy policy',
+    privacyAnchor: 'en',
+    trademark: 'Google Play is a trademark of Google LLC.',
+    board: {
+      label: 'Playable Gravity Spin level',
+      pieces: ['circle', 'square', 'diamond'],
+      piece: '{shape}, row {row}, column {col}',
+      down: 'Gravity pulls down',
+      right: 'Gravity pulls right',
+      up: 'Gravity pulls up',
+      left: 'Gravity pulls left',
+      single: 'That one is alone. Find two that touch.',
+      won: 'Solved in {moves} moves. The best is {best}.',
+      stuck: 'No pairs left. Try another order.',
+      restart: 'Start again',
+    },
+  },
+  it: {
+    path: 'it/',
+    title: 'Giodex: giochi per telefono',
+    description: 'Giodex è uno studio indipendente che crea giochi per Android: rompicapi di logica, arcade in 3D e un’avventura con una storia.',
+    headline: 'Piccoli giochi con una regola che sorprende',
+    intro: 'Giodex è uno studio indipendente che crea giochi per Android: rompicapi di logica, arcade in 3D e un’avventura con una storia.',
+    tryIt: 'Questo è un vero livello di Gravity Spin. Tocca due o più pezzi vicini della stessa forma. Dopo ogni mossa la gravità gira.',
+    toGames: 'Scopri i giochi',
+    skip: 'Vai al contenuto',
+    gamesHeading: 'I giochi',
+    otherLanguage: 'English',
+    status: { released: 'Disponibile', testing: 'In test su Google Play', development: 'In sviluppo' },
+    store: 'Scarica da Google Play',
+    studioHeading: 'Che cosa hanno in comune i nostri rompicapi',
+    studio: [
+      ['Ogni livello ha una soluzione', 'Un programma li gioca tutti prima di te e conta il minimo di mosse che serve.'],
+      ['Funzionano offline', 'Non servono né connessione né account. I progressi si salvano sul tuo telefono.'],
+      ['Cinque lingue', 'Italiano, inglese, spagnolo, francese e tedesco.'],
+    ],
+    privacy: 'Informativa sulla privacy',
+    privacyAnchor: 'it',
+    trademark: 'Google Play è un marchio di Google LLC.',
+    board: {
+      label: 'Livello giocabile di Gravity Spin',
+      pieces: ['cerchio', 'quadrato', 'rombo'],
+      piece: '{shape}, riga {row}, colonna {col}',
+      down: 'La gravità tira in basso',
+      right: 'La gravità tira a destra',
+      up: 'La gravità tira in alto',
+      left: 'La gravità tira a sinistra',
+      single: 'Questo è da solo. Cercane due vicini.',
+      won: 'Risolto in {moves} mosse. Il minimo è {best}.',
+      stuck: 'Non ci sono più coppie. Prova un altro ordine.',
+      restart: 'Ricomincia',
+    },
+  },
+}
